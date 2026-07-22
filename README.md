@@ -2,6 +2,9 @@
 
 A collection of Python tools designed to generate G-code for 2D plotters, writing machines, and CNC drawing robots. This repository contains two main utilities: a high-precision outline converter using Potrace and an experimental AI-powered generator.
 
+
+
+
 ## 🛠️ Tools Included
 
 ### 1. Potrace G-Code Converter (`gcode_converter_potrace.py`)
